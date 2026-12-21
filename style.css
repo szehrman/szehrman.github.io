@@ -9,3 +9,9 @@ article.concept{display:block}
 @media(min-width:640px) and (max-width:800px){.hero h1{font-size:6.45vw}}
 
 @media(max-width:540px){nav{height:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 0}.name{width:100%;justify-content:center}nav a:nth-child(2){display:flex}}
+
+.public-reports{background:#fff3cf;border-left:5px solid var(--p);margin-top:45px;padding:clamp(18px,2.3vw,30px);scroll-margin-top:1rem}
+.public-reports h3{font-size:clamp(1.45rem,2.2vw,1.95rem);margin:0;letter-spacing:-.025em;line-height:1.15}
+.public-reports p{margin:.6em 0 0;max-width:94ch}
+.public-reports+article{border:0;padding-top:0;margin-top:32px}
+.access-link{display:block;width:fit-content;margin-top:9px;font-size:1rem;color:#78405a;text-decoration-thickness:1px;text-underline-offset:3px}
