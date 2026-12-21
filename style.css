@@ -7,3 +7,5 @@
 article.concept{display:block}
 .workphoto[src="beauty-prime.webp"]{object-position:50% 80%}
 @media(min-width:640px) and (max-width:800px){.hero h1{font-size:6.45vw}}
+
+@media(max-width:540px){nav{height:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 0}.name{width:100%;justify-content:center}nav a:nth-child(2){display:flex}}
